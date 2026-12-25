@@ -1,4 +1,5 @@
 """Image loading. Each picture is read from disk once and then shared by every sprite."""
+import sys
 from functools import cache
 from pathlib import Path
 
@@ -7,7 +8,10 @@ from PIL import Image, ImageDraw
 
 from .config import TILE
 
+# The game's own files. In the .exe these are unpacked to a temporary folder on every start...
 ROOT = Path(__file__).resolve().parent.parent
+# ...so the player's files (saved game, own levels) go next to the .exe instead.
+USER_ROOT = Path(sys.executable).resolve().parent if getattr(sys, "frozen", False) else ROOT
 
 
 def find(*names):

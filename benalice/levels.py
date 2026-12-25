@@ -15,12 +15,12 @@ import os
 from dataclasses import dataclass
 from pathlib import Path
 
-from .assets import ROOT
+from .assets import ROOT, USER_ROOT
 from .config import SCREEN_HEIGHT, SCREEN_WIDTH, SKIES, TILE
 from .ui import readable
 
 CAMPAIGN_DIR = ROOT / "levels"
-CUSTOM_DIR = ROOT / "my_levels"
+CUSTOM_DIR = USER_ROOT / "my_levels"
 
 # Smallest size that still fills the window
 MIN_COLS = -(-SCREEN_WIDTH // TILE)

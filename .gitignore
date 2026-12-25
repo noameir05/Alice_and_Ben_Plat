@@ -2,3 +2,5 @@
 __pycache__/
 ben_alice_save_v31.json
 *.tmp
+build/
+dist/

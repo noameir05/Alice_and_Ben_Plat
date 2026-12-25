@@ -3,11 +3,11 @@ import json
 import os
 from datetime import datetime
 
-from .assets import ROOT
+from .assets import USER_ROOT
 from .config import DIFFICULTY_TABLE
 
 SAVE_VERSION = 2
-SAVE_PATH = ROOT / "ben_alice_save_v31.json"
+SAVE_PATH = USER_ROOT / "ben_alice_save_v31.json"
 
 
 def write(state):
